@@ -2,7 +2,7 @@
 
 [← Depois de 1991](04-mundo-pos-1991.md) · [Próximo: Oriente Médio →](06-oriente-medio.md)
 
-> 📅 Situação atualizada em **16/11/2026**.
+> 📅 Situação atualizada em **23/11/2026**.
 
 ---
 
@@ -41,14 +41,16 @@
 
 **🌍 Boa parte do Sul Global** (Brasil, Índia, África do Sul) condena a violação de fronteiras em votações na ONU, mas **não adere às sanções** e defende negociações. O Brasil tenta se apresentar como possível mediador.
 
-## 5. Onde estamos agora (meados de novembro de 2026)
+## 5. Onde estamos agora (fim de novembro de 2026)
 
-- **Frente de batalha:** a Rússia controla cerca de um quinto do território ucraniano (Crimeia e partes de Donetsk, Luhansk, Zaporíjia e Kherson). Os dois exércitos seguem praticamente travados numa linha de cerca de 1.200 km. Segundo o ISW, as defesas ucranianas **frearam bastante o avanço russo em 2026**, e Kiev diz ter feito contra-ataques em Dnipropetrovsk, Donetsk e Zaporíjia (dados que não dá para confirmar de forma independente).
-- **Inverno e energia:** a Rússia mantém a ofensiva contra a rede elétrica. Em **7/11**, lançou 36 mísseis balísticos (só quatro foram derrubados; Zelensky culpa a falta de mísseis Patriot e diz que parte deles eram KN-23 fornecidos pela Coreia do Norte) e 172 drones contra Kiev e outras 12 regiões, atingindo subestações, uma grande ponte sobre o Dnipro e um jardim de infância. Os ataques de drones dos dois lados continuaram durante as negociações: em 10 e 11/11, a Ucrânia relatou mais de 160 drones russos por noite, e a Rússia disse ter derrubado centenas de drones ucranianos. Moscou diz mirar alvos militares e de energia; Kiev diz que o objetivo é deixar a população no frio. A Ucrânia segue atacando refinarias russas.
-- **As conversas de Abu Dhabi (10 e 11/11):** foram as primeiras negociações a três (EUA, Ucrânia e Rússia) em nove meses. Pelos EUA, participaram Steve Witkoff e Jared Kushner; a Ucrânia foi liderada por Rustem Umerov, e a Rússia, por Vladimir Medinsky. Representantes de França, Reino Unido, Alemanha e Itália estiveram em Abu Dhabi, mas a Rússia recusou tê-los na mesa. **Não houve avanço sobre o fim da guerra**, mas os dois lados concordaram com uma **nova troca de prisioneiros "em larga escala"** (Zelensky falou em 1.000 ou 1.500 de cada lado; os detalhes ainda não foram divulgados). Os americanos foram depois a Moscou falar com Putin, e Zelensky se reuniu com eles em Dublin. Uma nova rodada, desta vez com participação europeia, já foi anunciada, ainda sem data confirmada.
-- **Leituras diferentes:** Kushner e o secretário de Estado Marco Rubio chamaram as conversas de produtivas e um "passo positivo"; Trump disse que a guerra vai "acabar logo". Zelensky as descreveu como construtivas. Medinsky disse que houve pontos em comum e outros não, mas também que "cada centímetro de terra russa" voltará à Rússia "de um jeito ou de outro". Do lado ucraniano, um deputado disse não ter esperança além da troca de prisioneiros, e o chanceler alemão Merz disse não ter grandes expectativas.
-- **O nó continua o mesmo:** a Rússia exige que a Ucrânia entregue **todo o Donbass**, inclusive a parte que ainda controla (cerca de 5 mil km²), desista da OTAN e aceite limites ao seu exército. Segundo o jornal britânico *Telegraph*, os enviados americanos chegaram a sugerir **redesenhar as fronteiras administrativas de Donetsk e Luhansk** seguindo a linha de frente; a Ucrânia rejeitou e diz que não reconhecerá a ocupação "nem de fato, nem de direito". Kiev quer primeiro um cessar-fogo, garantias de segurança fortes e diz que território só se discute num encontro entre Zelensky e Putin, que o Kremlin recusa.
-- **Próximo capítulo:** Putin, Trump e Xi Jinping devem fazer um inédito encontro a três em **Shenzhen, na China, em 19/11** (veja o [módulo 7](07-eua-china.md)). Segundo um funcionário americano, porém, Trump não pretende levar a Ucrânia para essa mesa.
+- **Frente de batalha:** a Rússia controla cerca de um quinto do território ucraniano (Crimeia e partes de Donetsk, Luhansk, Zaporíjia e Kherson). Os dois exércitos seguem praticamente travados numa linha de cerca de 1.200 km. Em **18/11**, o ISW registrou que **nenhum dos lados avançou**; a Ucrânia fez contra-ataques perto de Kupiansk e Orikhiv (dados que não dá para confirmar de forma independente).
+- **A ponte da Crimeia:** em **17/11**, a Ucrânia atacou a **ponte de Kerch**, que liga a Rússia à Crimeia anexada, com drones e mísseis de fabricação própria (Neptune e Flamingo). Parte da pista rodoviária desabou e o tráfego de carros parou; os trens voltaram a circular no mesmo dia. Zelensky chamou o ataque de "inédito"; o Kremlin disse que a ponte será reconstruída "ainda melhor". Na mesma noite, a Rússia disse ter derrubado **mais de 1.400 drones ucranianos** (um recorde, com centenas indo para a região de Moscou) e atingiu com mísseis balísticos as duas principais pontes de Kiev sobre o Dnipro. Houve mortos dos dois lados e cortes de luz em três regiões ucranianas. A Ucrânia também segue atacando refinarias russas.
+- **Inverno e energia:** a guerra contra a rede elétrica continua. Moscou diz mirar alvos militares e de energia; Kiev diz que o objetivo é deixar a população no frio. O Reino Unido anunciou 240 milhões de libras em defesa antiaérea para o inverno.
+- **O que saiu de Abu Dhabi (10 e 11/11):** foram as primeiras negociações a três (EUA, Ucrânia e Rússia) em nove meses, com Steve Witkoff e Jared Kushner pelos EUA, Rustem Umerov pela Ucrânia e Vladimir Medinsky pela Rússia. **Não houve avanço sobre o fim da guerra**, mas os dois lados concordaram com uma **troca de prisioneiros "em larga escala"**. Até 23/11, ela ainda não tinha acontecido: em **19/11**, Kushner disse que "milhares" de prisioneiros devem voltar para casa "nas próximas semanas".
+- **Putin endurece:** em **19/11**, depois do ataque à ponte, Putin disse que **não vai mais negociar** tréguas parciais para a infraestrutura de energia e o Mar Negro, que vinha considerando, e prometeu uma resposta "muito mais dolorosa". Ao mesmo tempo, convidou "os europeus" a Moscou para "esclarecer sua posição".
+- **A Europa quer entrar na mesa:** também em **19/11**, a **"Coalizão dos Dispostos"** (cerca de 30 a 40 países que apoiam a Ucrânia) se reuniu em **Berlim**, com Zelensky, Witkoff, Kushner, o chanceler alemão Merz, o presidente francês Macron e o primeiro-ministro britânico; Trump participou por telefone. Kushner disse que a Rússia **aceitou um formato com os europeus** e que Trump quer um acordo "com a Europa ao seu lado". Zelensky pediu uma primeira reunião técnica com participação europeia plena, e a Comissão Europeia propôs um novo **empréstimo de 45 bilhões de euros** à Ucrânia. A próxima rodada ainda não tem data nem local.
+- **O nó continua o mesmo:** a Rússia exige que a Ucrânia entregue **todo o Donbass**, inclusive a parte que ainda controla (cerca de 5 mil km²), desista da OTAN e aceite limites ao seu exército. Medinsky disse que "cada centímetro de terra russa" voltará à Rússia "de um jeito ou de outro". Kiev rejeita redesenhar fronteiras (segundo o *Telegraph*, os americanos chegaram a sugerir isso), diz que não reconhecerá a ocupação "nem de fato, nem de direito" e quer primeiro um cessar-fogo e garantias de segurança fortes.
+- **A cúpula a três:** em **19/11**, em Shenzhen, Trump, Xi Jinping e Putin fizeram um encontro inédito (veja o [módulo 7](07-eua-china.md)). A declaração final **não citou a Ucrânia**, mas Putin disse que o tema dominou sua conversa a sós com Trump, que o chamou de "meu amigo" e descartou novas sanções. Moscou falou numa "nova Yalta" (veja o [módulo 2](02-historia-ate-1945.md)); Zelensky alertou contra uma "Yalta 2.0", isto é, grandes potências decidindo o destino de países menores sem eles; e Macron disse que o texto "não equivale a uma reorganização do mundo".
 
 ## 6. E a Europa?
 
@@ -64,18 +66,20 @@
 2. Um acordo de paz em que a Ucrânia cede território seria "paz" ou "recompensa à agressão"? Que argumentos cada lado daria?
 3. Por que a derrota de Orbán na Hungria importa para a Ucrânia?
 4. Por que uma troca de prisioneiros pode sair de uma negociação que não chega a um acordo de paz?
+5. Por que a Ucrânia e a Europa se preocupam tanto com a ideia de uma "nova Yalta"?
 
 ### Fontes
+- [AP via STLPR — Rússia derruba mais de 1.400 drones enquanto Kiev atinge a ponte da Crimeia (17/11/2026)](https://www.stlpr.org/npr/2026-11-17/russia-downs-over-1-400-ukrainian-drones-as-kyiv-hits-a-key-bridge-in-crimea)
+- [Kyiv Independent — "Não vamos negociar": Putin reage ao ataque à ponte da Crimeia (19/11/2026)](https://kyivindependent.com/we-will-not-negotiate-putin-addresses-ukraines-strikes-on-crimean-bridge/)
+- [European Pravda — Putin convida os europeus a Moscou (19/11/2026)](https://www.eurointegration.com.ua/eng/news/2026/11/19/7250370/)
+- [The National — Berlim recebe Zelensky enquanto Putin esfria conversas diretas (19/11/2026)](https://www.thenationalnews.com/news/europe/2026/11/19/berlin-hosts-zelenskyy-as-putin-cools-on-direct-talks/)
+- [Fox News — Zelensky pede conversas ampliadas; Kushner fala em "milhares" de prisioneiros (19/11/2026)](https://www.foxnews.com/world/zelenskyy-presses-us-expanded-russia-talks-kushner-announces-breakthrough)
+- [The Defense Post — O encontro Trump–Putin em Shenzhen (19/11/2026)](https://thedefensepost.com/2026/11/19/trump-putin-meeting-shenzhen/)
+- [ISW — Avaliação da campanha russa (18/11/2026)](https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026)
 - [PBS/AP — Rússia e Ucrânia fazem quase 4 horas de conversas em Abu Dhabi (10/11/2026)](https://www.pbs.org/newshour/world/russia-and-ukraine-hold-nearly-4-hours-of-u-s-mediated-talks-in-abu-dhabi)
-- [ABC News — Rússia, Ucrânia e EUA se reúnem em Abu Dhabi (10/11/2026)](https://abcnews.com/International/russia-ukraine-us-meet-abu-dhabi-talks-trump/story?id=137970621)
-- [ABC News — Conversas terminam sem anúncio de avanço, em meio a ataques de drones (11/11/2026)](https://abcnews.com/International/ukraine-russia-exchange-hundreds-drones-day-2-abu/story?id=138038984)
 - [Kyiv Post — Ucrânia rejeita plano dos EUA de redesenhar fronteiras do Donbass (11/11/2026)](https://www.kyivpost.com/post/89765)
 - [Kyiv Post — Medinsky promete retomar "cada centímetro" e anuncia troca de prisioneiros (11/11/2026)](https://www.kyivpost.com/post/89788)
-- [Kyiv Post — Ataque russo a Kiev com 36 mísseis e 172 drones (07/11/2026)](https://www.kyivpost.com/post/89424)
-- [Kyiv Post — Zelensky cobra mísseis Patriot e cita KN-23 norte-coreanos (07/11/2026)](https://www.kyivpost.com/post/89444)
-- [Al Jazeera — O que esperar do encontro Trump–Xi–Putin (14/11/2026)](https://www.aljazeera.com/news/2026/11/14/trump-xi-putin-trilateral-meeting-at-apec-what-to-expect)
-- [Kyiv Post — EUA marcam conversas em Abu Dhabi (03/11/2026)](https://www.kyivpost.com/post/88971)
-- [ISW — Avaliação da campanha russa (31/10/2026)](https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-31-2026)
+- [Al Jazeera — Cúpula Trump–Xi–Putin: cinco pontos principais (19/11/2026)](https://aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways)
 - [ISW via Korabelov — ritmo russo desacelera em 2026](https://korabelov.info/en/2026/08/602396/isw-in-2026-russia-s-pace-sharply-slowed-the-buffer-zone-near-kharkiv-remains-out-of-reach/)
 - [AP via KTTC — Orbán reconhece derrota (12/04/2026)](https://www.kttc.com/2026/04/12/hungarian-prime-minister-orbn-concedes-defeat-european-electoral-earthquake/?outputType=amp)
 

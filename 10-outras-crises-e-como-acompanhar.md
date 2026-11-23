@@ -2,7 +2,7 @@
 
 [← Extrema-direita](09-extrema-direita-populismo.md) · [Glossário →](glossario.md)
 
-> 📅 Situação atualizada em **16/11/2026**.
+> 📅 Situação atualizada em **23/11/2026**.
 
 ---
 
@@ -12,20 +12,21 @@ Algumas das piores tragédias do mundo recebem pouca atenção. Vale conhecer as
 
 ### 🇸🇩 Sudão: a maior crise humanitária do mundo
 - **Desde abril de 2023**, o exército sudanês (do general **al-Burhan**) luta contra as **Forças de Apoio Rápido (RSF)**, uma força paramilitar liderada pelo general **Hemedti**. Os dois tinham dado juntos um golpe em 2021 e brigaram pelo poder.
-- Mais de **13 milhões de pessoas** foram deslocadas, e cerca de **33,7 milhões** precisam de ajuda. Há **fome confirmada** em partes de Darfur e Kordofan.
+- Pelo menos **59 mil pessoas** morreram, segundo organizações humanitárias (o número real deve ser maior), cerca de **14 milhões** foram deslocadas, e cerca de **33,7 milhões** precisam de ajuda. Há **fome confirmada** em partes de Darfur e Kordofan.
 - Em **outubro de 2025**, as RSF tomaram a cidade de **El Fasher**. Uma missão da ONU concluiu em 2026 que houve crimes contra a humanidade e **genocídio** contra comunidades não árabes.
-- Em 2026, a guerra avança para o Kordofan, com ataques de drones que já mataram mais de mil civis só nos primeiros cinco meses do ano. Não há cessar-fogo duradouro.
+- Em 2026, a guerra avança para o Kordofan. Segundo o Escritório de Direitos Humanos da ONU (18/11), **pelo menos 1.630 civis foram mortos por drones** de janeiro a outubro, quase três em cada quatro mortes de civis confirmadas no período, a maioria no Kordofan. Não há cessar-fogo duradouro.
+- **O exército contra-ataca:** desde o início de novembro, o exército e seus aliados retomaram mais de 30 vilas e cidades no Kordofan do Norte e do Oeste, que estavam com as RSF desde 2025, e em meados do mês chegaram a cerca de 60 km de **Al Nuhud**, um reduto das RSF. Analistas dizem que, se a ofensiva continuar, as RSF podem ficar vulneráveis até em Darfur. Os dois lados são acusados de matar civis: um grupo sudanês de advogados denunciou um bombardeio do exército que matou pelo menos 13 civis no Kordofan do Oeste por volta de 15/11 (sem confirmação independente).
 - **El Obeid**, capital do Kordofan do Norte e cidade-chave no caminho para Cartum, virou o novo foco. Um relatório da ONU de **28/10/2026** diz que os moradores estão presos entre os **drones das RSF**, que atingem casas, escolas e redes de água e luz, e as **prisões arbitrárias do exército**, que mantém milhares de detidos em locais superlotados. Segundo a missão, outubro teve o maior número de ataques de drones contra civis de toda a guerra, e só cerca de 30% dos hospitais da cidade funcionam.
 - **Guerra contra a infraestrutura:** os drones de longo alcance (que voam até 1.500 km) viraram a principal arma da guerra. Segundo o UNICEF (10/11), até **15 usinas elétricas** foram atingidas só em outubro, e na última semana do mês não houve um dia sem ataque a uma usina; dois em cada três casos de crianças mortas neste ano foram causados por drones. Os cortes de luz deixam hospitais e redes de água sem funcionar. O UNICEF não conseguiu apontar o autor de todos esses ataques, mas observou que eles dificilmente interessariam ao exército. A ONU diz que mais de 15 milhões de pessoas precisam de abrigo e que a ajuda para as crianças tem só um terço do dinheiro necessário.
 - **Tensão com a Etiópia:** o governo sudanês acusou formalmente a Etiópia, na ONU e na União Africana, de deixar as RSF lançarem drones a partir do seu território (fala em 70 ataques com 187 drones entre fevereiro e outubro). A Etiópia nega e acusa o Sudão de apoiar rebeldes etíopes. Há vozes no exército sudanês pedindo guerra contra o vizinho, mas analistas acham que o medo de uma escalada regional por enquanto segura os dois lados.
-- Potências regionais apoiam lados diferentes, o que prolonga o conflito. A missão da ONU encontrou uma rede que abastece as RSF passando por Chade, Líbia, Somália (Puntland) e Emirados Árabes Unidos, e pede que o embargo de armas, hoje limitado a Darfur, valha para todo o Sudão.
+- Potências regionais apoiam lados diferentes, o que prolonga o conflito. A missão da ONU encontrou uma rede que abastece as RSF passando por Chade, Líbia, Somália (Puntland) e Emirados Árabes Unidos, e pede que o embargo de armas, hoje limitado a Darfur, valha para todo o Sudão. Em novembro, a Anistia Internacional fez o mesmo pedido, incluindo os drones, e disse que os ataques das RSF a El Obeid podem ser crimes de guerra.
 
 ### Outros conflitos para ter no radar
 - **🇨🇩 República Democrática do Congo:** guerra no leste, rica em minerais usados em celulares, com o grupo M23 e o envolvimento de Ruanda.
 - **🌍 Sahel** (Mali, Burkina Faso, Níger): golpes militares, grupos jihadistas, saída das tropas francesas e aproximação com a Rússia.
 - **🇲🇲 Mianmar:** guerra civil desde o golpe militar de 2021.
 - **🇭🇹 Haiti:** gangues controlam grande parte da capital.
-- **🇾🇪 Iêmen:** os Houthis, apoiados pelo Irã, atacam navios e a Arábia Saudita, que responde com bombardeios. Os combates no país voltaram com força em 2026, a ONU fala em mais de 300 mil deslocados no oeste do Iêmen, e em novembro os Houthis avançavam em direção a Áden, sede do governo reconhecido internacionalmente (veja o [módulo 6](06-oriente-medio.md)).
+- **🇾🇪 Iêmen:** os Houthis, apoiados pelo Irã, atacam navios e a Arábia Saudita, que responde com bombardeios. A trégua no país desabou em julho de 2026, e a ONU fala em mais de 1.600 mortos e 300 mil deslocados desde então. Em meados de novembro, as forças do governo reconhecido internacionalmente recuaram para defender **Áden**, sua sede, e os Houthis chegaram a algumas dezenas de quilômetros da cidade; a coalizão saudita respondeu com bombardeios (veja o [módulo 6](06-oriente-medio.md)).
 - **🇮🇳🇵🇰 Índia e Paquistão:** a Caxemira segue como foco de tensão entre duas potências nucleares.
 
 ---
@@ -81,7 +82,10 @@ Algumas das piores tragédias do mundo recebem pouca atenção. Vale conhecer as
 - [ONU News — No Sudão, ataques de drones de longo alcance viraram regra (10/11/2026)](https://news.un.org/en/story/2026/11/1168771)
 - [Al Jazeera — Ataques de drones das RSF expõem tensão entre Sudão e Etiópia (03/11/2026)](https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia)
 - [Darfur24 — Ataques de drones no Sudão nesta semana (06/11/2026)](https://darfur24.com/en/2026/11/06/drone-strikes-in-sudan-this-week/)
-- [Times of Israel — Ao vivo: Houthis avançam sobre Áden (15/11/2026)](https://www.timesofisrael.com/liveblog-november-15-2026/)
+- [The National — Forças de al-Burhan avançam rumo a reduto das RSF; ONU alerta para mortes por drones (18/11/2026)](https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/)
+- [Al Jazeera — Ataque aéreo do exército sudanês mata 13 no oeste do país (16/11/2026)](https://www.aljazeera.com/news/2026/11/16/sudanese-army-air-attack-kills-13-in-western-sudan-rights-group)
+- [Sudan Tribune — Anistia pede embargo de armas em todo o Sudão (19/11/2026)](https://sudantribune.com/?p=321423)
+- [Al Jazeera — Houthis avançam sobre Áden e coalizão saudita ataca (18/11/2026)](https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites)
 - [CFR — Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict)
 
 [← Extrema-direita](09-extrema-direita-populismo.md) · [Glossário →](glossario.md)
